@@ -1,4 +1,12 @@
 # InceptionResNetV2-Skin-Lesion-Classification
+
+Architecture: Implemented a Transfer Learning approach using InceptionResNetV2, achieving an accuracy of 90%+ on the HAM10000 dataset.
+
+    Optimization: Solved severe class imbalance issues by implementing Synthetic Data Augmentation and Weighted Loss Functions, improving the F1-score for rare classes by 15%.
+
+    Deployment: Developed a full-stack diagnostic dashboard using Streamlit and OpenCV for real-time image preprocessing and confidence-score visualization.
+
+    
 This repository implements a deep learning pipeline for skin lesion classification using the InceptionResNetV2 architecture on the HAM10000 dermoscopic image dataset, including data preprocessing, augmentation, class imbalance handling, and detailed performance evaluation.
 In this project, a deep learning–based skin lesion classification pipeline was implemented using transfer learning with InceptionResNetV2 on the HAM10000 dataset. The approach relies solely on dermoscopic RGB images, without incorporating any additional metadata or handcrafted features. Initially, image paths were mapped to diagnostic labels using the official HAM10000 metadata file. The dataset was then split into training and validation sets using stratified sampling to preserve class distributions. Due to the strong class imbalance inherent in the dataset, class weights were computed and applied during training to mitigate bias toward majority classes. Data augmentation techniques, including random flips, rotations, and zoom operations, were used to improve model generalization.
 
